@@ -3,12 +3,12 @@
 When you install a package using composer it will by default use the `zip` distribution created by GitHub. Check the release page for the md5 hash for the release and verify it matches:
 
 ```bash
-md5sum $HOME/.composer/cache/files/kleijnweb/swagger-bundle/*.zip | cut -d ' ' -f 1
+md5sum $HOME/.composer/cache/files/kleijnweb/rest-e-tag-bundle/*.zip | cut -d ' ' -f 1
 ```
 
 # Verifying Git Tags
 
-Release tags are [signed](https://git-scm.com/book/tr/v2/Git-Tools-Signing-Your-Work#Verifying-Tags). To validate your download use `git tag -v v$SWAGGER_BUNDLE_VERSION` after cloning.
+Release tags are [signed](https://git-scm.com/book/tr/v2/Git-Tools-Signing-Your-Work#Verifying-Tags). To validate your download use `git tag -v v$BUNDLE_VERSION` after cloning.
 
 Assuming you do not have my GPG key installed, git will complain: 
 
